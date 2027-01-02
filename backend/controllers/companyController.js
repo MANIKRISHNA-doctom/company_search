@@ -55,7 +55,7 @@ export const searchCompanies = async (req, res) => {
           LOWER(name) LIKE '%' || $${index} || '%'
           OR LOWER(COALESCE(old_name, '')) LIKE '%' || $${index} || '%'
           OR LOWER(company_number) LIKE '%' || $${index} || '%'
-          OR ${searchExpression} >= 0.13
+          OR ${searchExpression} >= 0.16
         )
       `);
     }
