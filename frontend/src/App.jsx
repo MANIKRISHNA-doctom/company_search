@@ -137,7 +137,6 @@ export default function App() {
 
           <p className="mt-2 text-slate-500">
             Search by company name, previous name or company number.
-            Spelling mistakes are okay.
           </p>
         </section>
 
